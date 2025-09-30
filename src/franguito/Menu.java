@@ -1,16 +1,33 @@
 package franguito;
 
+//import java.util.ArrayList;
 import java.util.InputMismatchException;
 import java.util.Scanner;
+
+import franguito.model.Acompanhamento;
+import franguito.model.FrangoAssado;
+import franguito.model.Produto;
 import franguito.util.Cores;
+
 
 public class Menu {
 	private static final Scanner teclado = new Scanner(System.in);
 
 	public static void main(String[] args) {
+	//	ArrayList<Produto> produtos = new ArrayList<>();
+		//Teste
+		Produto p1 = new FrangoAssado(1,"Frango Assado", 50, "Grande");
+		p1.exibirDetalhes();
 
+		Produto p2 = new FrangoAssado(2,"Frango a passarinho", 30, "Batatas");
+		p2.exibirDetalhes();
+
+		Produto pp2 = new Acompanhamento(2,"Frango a passarinho", 30, "Mandioca");
+		pp2.exibirDetalhes();
+		
 		int opcao;
-		// criarContasTeste();
+			
+		
 		while (true) {
 
 			System.out.println("*****************************************************");
@@ -28,6 +45,7 @@ public class Menu {
 			System.out.println("*****************************************************");
 			System.out.println("Entre com a opção desejada:                          ");
 			System.out.println("                                                     ");
+			
 			
 			try {
 				opcao = teclado.nextInt();
@@ -63,6 +81,7 @@ public class Menu {
 				case 2:
                     System.out.println("Você escolheu listar os produtos.\n");
                     // listarProdutos();
+                
 					keyPress();
 					break;
 				case 3:
