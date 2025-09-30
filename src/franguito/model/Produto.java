@@ -49,7 +49,7 @@ public abstract class Produto {
 	public void exibirDetalhes() {
 		
 		System.out.println("\n***************************************");
-		System.out.println("detalhes do pedido");
+		System.out.println("Produto");
 		System.out.println("***************************************");
 		System.out.println("Produto: " + nome + " | Preço: R$" + preco);
 	}
