@@ -19,8 +19,8 @@ public class Menu {
 			System.out.println("                                                     ");
 			System.out.println("*****************************************************");
 			System.out.println("                                                     ");
-			System.out.println("            1 - Cadastrar produtos	'	             ");
-			System.out.println("            2 - Listar Produtos		                 ");
+			System.out.println("            1 - Cadastrar produtos		             ");
+			System.out.println("            2 - Listar Produtos		      	         ");
 			System.out.println("            3 - Fazer pedido		                 ");
 			System.out.println("            4 - Finalizar Pedido		             ");
 			System.out.println("            0 - Sair                                 ");
